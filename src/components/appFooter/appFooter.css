@@ -1,0 +1,40 @@
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #00ff41;
+    background: 
+        repeating-linear-gradient(
+            0deg,
+            rgba(0, 255, 65, 0.03) 0px,
+            rgba(0, 255, 65, 0.03) 1px,
+            transparent 1px,
+            transparent 2px
+        );
+}
+
+.footer__status-bar {
+    display: flex;
+    gap: 20px;
+}
+
+.footer__status-item {
+    background: rgba(0, 255, 65, 0.05);
+    padding: 15px;
+    border: 1px solid #00ff41;
+    border-radius: 2px;
+    width: 200px;
+}
+
+.footer__status-label {
+    color: #008631;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.footer__status-value {
+    color: #00ff41;
+    font-weight: bold;
+    text-align: center;
+}

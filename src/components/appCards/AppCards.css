@@ -1,0 +1,177 @@
+.main__section-cards {
+    height: 1050px;
+    min-height: 1050px;
+    max-height: 1050px;
+    overflow-y: auto;
+    color-scheme: dark light;
+    border-bottom: 1px solid #00ff41;
+    background: 
+    repeating-linear-gradient(
+        0deg,
+        rgba(0, 255, 65, 0.03) 0px,
+        rgba(0, 255, 65, 0.03) 1px,
+    transparent 1px,
+    transparent 2px
+    );
+}
+
+.main__section-cards::-webkit-scrollbar {
+  width: 0;
+}
+
+.main__section--ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-left: 0;
+    gap: 20px;
+}
+
+.main__section--ul > li {
+    flex: 0 0 30%;
+    margin-bottom: 30px;
+    padding: 0;
+    
+}
+
+.main__section--li {
+    border: 1px solid #00ff41;
+    padding: 10px 10px 10px 10px;
+    background: 
+    repeating-linear-gradient(
+        0deg,
+        rgba(0, 255, 65, 0.03) 0px,
+        rgba(0, 255, 65, 0.03) 1px,
+    transparent 1px,
+    transparent 2px
+    );
+}
+
+.main__section--li:hover {
+    background: rgba(0, 255, 157, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 255, 157, 0.4);
+}
+
+.main__section-img {
+    width: 100%;
+    height: 100%; 
+    margin: 0 auto;
+    object-fit: cover; 
+}
+
+.main__section-name {
+    color: #00ff9d;
+    text-shadow: 0 0 10px #00ff41;
+    text-align: center;
+
+}
+
+.main__section-h2 {
+    color: #00ff9d;
+    text-align: center;
+    font-size: 36px;
+    margin-top: 0px;
+    padding-top: 20px;
+    text-shadow: 0 0 5px #00ff9d, 0 0 10px #00ff9d, 0 0 15px #00ff9d;
+    animation: cyberGlow 3s ease-in-out infinite;
+}
+
+@keyframes cyberGlow {
+    0%, 100% {
+        opacity: 0.7;
+        text-shadow: 0 0 5px #00ff9d, 0 0 10px #00ff9d;
+    }
+    50% {
+        opacity: 1;
+        text-shadow: 0 0 10px #00ff9d, 0 0 20px #00ff9d, 0 0 30px #00ff9d, 0 0 40px #0ff;
+    }
+}
+
+.modal__overlay {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal__card {
+    background: 
+    repeating-linear-gradient(
+        0deg,
+        rgba(0, 255, 65, 0.03) 0px,
+        rgba(0, 255, 65, 0.03) 1px,
+    transparent 1px,
+    transparent 2px
+    );
+    border-radius: 12px;
+    border: 2px solid #00ff41 !important;
+    padding: 0;
+    max-width: 500px;
+    width: 90%;
+    max-height: 90vh;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: modalAppear 0.3s ease-out;
+}
+
+.modal__card:focus {
+    border: 2px solid #00ff41 !important;
+    outline: none; /* если есть outline */
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.modal__card-h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #00ff41;
+}
+
+.modal__card-price {
+    color: #00ff41;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.modal__card-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.modal__card-btn {
+    display: flex;
+    justify-content: center; 
+    gap: 15px;
+    width: 100%;
+}
+
+.modal__card-desc {
+    color: #00ff41;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+}

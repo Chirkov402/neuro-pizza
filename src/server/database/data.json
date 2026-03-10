@@ -1,0 +1,677 @@
+{
+  "cardsMenu": [
+    {
+      "id": "0",
+      "category": "pizza",
+      "name": "Сборщик Долгов",
+      "price": "100",
+      "url": "debt-collector.jpeg",
+      "description": "Пицца для жёстких переговоров. Тонкое хрустящее тесто, как закон, который гнут, но не ломают. Начинка из острой чоризо, копчёного бекона и халапеньо — это ваш главный аргумент. Вместо томатного соуса — база из жгучего шрирача, припорошённая «пеплом» из чёрного кунжута. Сыр? Только твёрдый, выдержанный чеддер — он не плавится, он выплавляется. Идеальна для подкрепления после изъятия имущества."
+    },
+    {
+      "id": "1",
+      "category": "snacks",
+      "name": "Топливные Стержни",
+      "price": "150",
+      "url": "fuel-rods.jpg",
+      "description": "Это не просто хлебные палочки. Это высокооктановое топливо для оператора. Поленья теста с добавлением угольной пыли, обмазанные чесночным маслом и запечённые до состояния хрупкой оболочки реактора. Подаются с контейнером расплавленного сыра «Чеддер-80» с острыми включениями чипотле."
+    },
+    {
+      "id": "2",
+      "category": "drinks",
+      "name": "COCA-COLA COLD WIRE",
+      "price": "250",
+      "url": "cold-wire.jpg",
+      "description": "Для операторов, работающих на износ. Это не просто кола. Это тонизирующий протокол. Классический вкус Coca-Cola, модифицированный экстрактом ледяного кофе и нотами чёрной смородины. Даёт не сахарный прилив, а чёткий, сфокусированный чип энергии. Вкус — как удар током по рецепторам: сначала газация, затем горьковатая прохлада кофе и металлическое послевкусие ягод. Идеален для ночных дежурств."
+    },
+    {
+      "id": "3",
+      "category": "snacks",
+      "name": "Болты Напряжения",
+      "price": "150",
+      "url": "tension-bolts.jpg",
+      "description": "Закуска для экстренной подзарядки. Спирали картофельных лент, закалённые в масле до состояния пружинной стали, щедро приправленные «металлической» приправой из паприки, чесночного порошка и солёной пыли водорослей. Подаются в жестяной банке с этикеткой «Техническая смазка. Огнеопасно»"
+    },
+    {
+      "id": "4",
+      "category": "snacks",
+      "name": "Гидравлическая Сборка",
+      "price": "150",
+      "url": "hydraulic-assembly.jpg",
+      "description": "Не разбирается, только поглощается. Многослойная структура из хрустящих блинчиков с угольной мукой, прослоенных тягучим сыром, маринованным острым перцем и шипами вяленой говядины. Нарезана на точные прямоугольные модули. Подается с гидравлической жидкостью — соусом из авокадо с лаймом и чёрной солью."
+    },
+    {
+      "id": "5",
+      "category": "snacks",
+      "name": "Криогенные Крылья",
+      "price": "550",
+      "url": "cryogenic-wings.jpg",
+      "description": "Куриные крылья, прошедшие криогенную подготовку. Сначала они маринуются в ледяном рассоле с соевым соусом, что делает их мясо плотным, как титановая броня, а затем обжариваются до хрустящей угольной корочки. Поливаются «жидким азотом» — мятно-горчичным соусом с ослепительно белым цветом и ледяной остротой."
+    },
+    {
+      "id": "6",
+      "category": "snacks",
+      "name": "Аккумуляторные Блоки",
+      "price": "550",
+      "url": "battery-packs.jpg",
+      "description": "Источник энергии для длительной слежки. Обожжённые в печи блоки из лаваша, наполненные высококонцентрированной смесью: паштет из копчёной скумбрии, каперсы и солёные огурцы. Сверху — контактные площадки из плавленого сыра. Заряжают на всю смену. Подаются с «зарядным устройством» — острым чесночным айоли."
+    },
+    {
+      "id": "7",
+      "category": "pizza",
+      "name": "Нулевой Контур",
+      "price": "550",
+      "url": "zero-contour.jpeg",
+      "description": "Пицца, отключающая систему. Тёмное, почти угольное тесто — ваш пропуск в теневой сектор. На «интерфейс» нанесён соус песто из рукколы и вяленых томатов, имитирующий зелёный код. Сверху — модули маринованных артишоков, чипсы из пармезана и прошивающие вкус нити анчоуса. Ощущение, будто перезагружаешь вкусовые рецепторы. Рекомендована для операторов в условиях цейтнота."
+    },
+    {
+      "id": "8",
+      "category": "pizza",
+      "name": "Гидравлический Пресс",
+      "price": "550",
+      "url": "hydraulic-press.jpeg",
+      "description": "Пицца, не знающая пощады. Массивное, пышное тесто «сицилийская» — это броня вашего грузовика. Давление вкуса создают три вида мяса: пепперони, салями и фарш из говядины, спрессованные в единый слой под тяжестью моцареллы. Кислотная нота — маринованные огурчики и горчичный соус. Ешьте в перчатках. Оставляет следы"
+    },
+    {
+      "id": "9",
+      "category": "pizza",
+      "name": "Синтетический Агент",
+      "price": "550",
+      "url": "synthetic-agent.jpeg",
+      "description": "Пицца для работы под прикрытием. Имеет вид классической «Маргариты», но это лишь оболочка. Под безобидным слоем моцареллы скрывается цифровой взрыв умами: вяленые водоросли нори, каперсы и соус на основе соевого reduction. Тесто с добавлением активированного угля. Не привлекает внимания, но выполняет свою миссию безупречно."
+    },
+    {
+      "id": "10",
+      "category": "pizza",
+      "name": "Сканер Голема",
+      "price": "550",
+      "url": "golem-scanner.jpg",
+      "description": "Пицца для снятия цифрового следа. Основание из бездрожжевого теста — стабильная, как заблокированный протокол. Вместо соуса — слой сырного фондю с трюфельным маслом, алгоритм, проникающий в каждый байт. Сверху — матрица из идентично нарезанных беконных чипсов, угольных оливок и луковых ростков, словно данные на терминале. Не оставляет вкусовых улик, только цифровой отпечаток умами."
+    },
+    {
+      "id": "11",
+      "category": "pizza",
+      "name": "Роторный Молот",
+      "price": "550",
+      "url": "rotary-hammer.jpg",
+      "description": "Пицца, работающая на оборотных скоростях. Классическое тесто, прошедшее через механическую раскатку — ровное, как стальной лист. Соус «барбекю» — это смазочная жидкость для шестерней. Начинка-механизм: острые колбаски чоризо, обугленные края пепперони и вращающиеся противовесы из луковых колец. Сверху — двойная шестерня из чеддера и моцареллы. При употреблении издает хрустящие звуки работающего аппарата."
+    },
+    {
+      "id": "12",
+      "category": "drinks",
+      "name": "COCA-COLA NEON SPARK",
+      "price": "250",
+      "url": "neon-spark.jpg",
+      "description": "Охлаждает систему. Прожигает контур. Визуально — абсолютно прозрачная, как дистиллированная вода. Вкус обманывает ожидания: ледяная мята ударяет первой, создавая эффект криогенного охлаждения, а затем по горлу проносится волна жгучего перца чили, оставляя после себя лишь слабый отголосок ванильной классики. Напиток-провокация. Не гасит жажду, а перезагружает её."
+    },
+    {
+      "id": "13",
+      "category": "drinks",
+      "name": "COCA-COLA RUST PROTOCOL",
+      "price": "250",
+      "url": "rust-protocol.jpg",
+      "description": "Напиток для подполья. Его вкус пахнет смазкой, дымом и старым железом. Глубокая, копчёная вишня, как след от сгоревшего чипа, смешивается с дерзким оригиналом колы. В послевкусии — лёгкая смолистая горчинка и холодный дым, окутывающий язык, как туман в промзоне. Пьётся в полумраке бара у ангарного дока."
+    }
+  ],
+  "cardsAbout": [
+    {
+      "id": "0",
+      "text": "Суперскорость."
+    },
+    {
+      "id": "1",
+      "text": "Идеальный алгоритм вкуса"
+    },
+    {
+      "id": "2",
+      "text": "Цена без сюрпризов"
+    },
+    {
+      "id": "3",
+      "text": "Только свежие ингредиенты"
+    },
+    {
+      "id": "4",
+      "text": "Отслеживание в реальном времени"
+    },
+    {
+      "id": "5",
+      "text": "Заказ в один клик"
+    }
+  ],
+  "users": [
+    {
+      "id": "f6b2"
+    },
+    {
+      "id": "1763651050338",
+      "name": "das",
+      "email": "2323@das",
+      "password": "dasdas",
+      "createdAt": "2025-11-20T15:04:10.338Z"
+    },
+    {
+      "id": "1763651567197",
+      "name": "вфы",
+      "email": "ds@dasd",
+      "password": "dasdasd",
+      "createdAt": "2025-11-20T15:12:47.197Z"
+    },
+    {
+      "id": "1763651745835",
+      "name": "das",
+      "email": "dsa@das",
+      "password": "dsadsa",
+      "createdAt": "2025-11-20T15:15:45.835Z"
+    },
+    {
+      "id": "1763651886712",
+      "name": "kek",
+      "email": "kek@wk",
+      "password": "kekekeke",
+      "createdAt": "2025-11-20T15:18:06.712Z"
+    },
+    {
+      "id": "78f3",
+      "name": "edas",
+      "email": "das@dasd",
+      "password": "dsadas",
+      "createdAt": "2025-11-20T15:18:45.133Z"
+    },
+    {
+      "id": "4fe8",
+      "name": "dsada",
+      "email": "dsad@das",
+      "password": "dasdas",
+      "createdAt": "2025-11-20T15:19:01.837Z"
+    },
+    {
+      "id": "1cee",
+      "name": "lalala",
+      "email": "lalal@allal",
+      "password": "lalalal",
+      "createdAt": "2025-11-20T15:29:52.063Z"
+    },
+    {
+      "id": "120e",
+      "name": "dsa",
+      "email": "das@das",
+      "password": "dasdas",
+      "createdAt": "2025-11-22T18:15:08.281Z"
+    },
+    {
+      "id": "d191",
+      "name": "qqqqq",
+      "email": "qqqqq@qqqq",
+      "password": "qqqqq",
+      "createdAt": "2025-11-22T18:19:15.518Z"
+    },
+    {
+      "id": "57c3",
+      "name": "ddddd",
+      "email": "dddd@dddd",
+      "password": "ddddddddddd",
+      "createdAt": "2025-11-22T18:19:44.778Z"
+    },
+    {
+      "id": "09f3",
+      "name": "wwwwwwwwwwwww",
+      "email": "wwwwwwww@wwww",
+      "password": "wwwwwwwwwww",
+      "createdAt": "2025-11-22T18:46:53.736Z"
+    },
+    {
+      "id": "1a46",
+      "name": "eeeee",
+      "email": "eeee@eeeee",
+      "password": "eeeeeeeeeee",
+      "createdAt": "2025-11-22T18:48:55.374Z"
+    },
+    {
+      "id": "a4d7",
+      "name": "das",
+      "email": "2323@das",
+      "password": "dasdas",
+      "createdAt": "2025-11-22T18:50:24.275Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "7f39",
+      "phone": "321321321321",
+      "address": "dasdasdsadasd",
+      "notes": "dasdas"
+    },
+    {
+      "id": "91d0",
+      "phone": "2323232323",
+      "address": "dsadasdadada",
+      "notes": "dada"
+    },
+    {
+      "id": "92b2",
+      "phone": "11111111111",
+      "address": "dasdasdadda",
+      "notes": "111111111",
+      "name": "das",
+      "email": "2323@das"
+    },
+    {
+      "id": "1468",
+      "phone": "222222222222222222",
+      "address": "dasdsadsadsa",
+      "notes": "dsadsa",
+      "name": "das",
+      "email": "2323@das",
+      "createdAt": "2025-11-24T14:45:25.136Z"
+    },
+    {
+      "id": "66e4",
+      "phone": "33333333333333",
+      "address": "dsadsadasdsa",
+      "notes": "dsadasd",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "0",
+          "name": "peperooni",
+          "price": "100",
+          "priceWithDiscount": 55,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 45,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "COLA",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 46,
+          "quantity": 2
+        }
+      ],
+      "price": "325.00",
+      "createdAt": "2025-11-24T14:49:20.493Z"
+    },
+    {
+      "id": "b573",
+      "phone": "33333344444",
+      "address": "dasdsadasdasd",
+      "notes": "dsadasd",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "0",
+          "name": "peperooni",
+          "price": "100",
+          "priceWithDiscount": 55,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 45,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "COLA",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 46,
+          "quantity": 2
+        }
+      ],
+      "price": "325.00",
+      "createdAt": "2025-11-24T14:50:53.570Z"
+    },
+    {
+      "id": "2eca",
+      "phone": "334433434343",
+      "address": "выфвыфвфывфывфыв",
+      "notes": "вфывфывыфвфывф",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "0",
+          "name": "peperooni",
+          "price": "100",
+          "priceWithDiscount": 55,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 45,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "COLA",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 46,
+          "quantity": 2
+        }
+      ],
+      "price": "325.00",
+      "createdAt": "2025-11-24T14:54:52.267Z"
+    },
+    {
+      "id": "d4e7",
+      "phone": "1111122222",
+      "address": "1213123123123",
+      "notes": "12312312312",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "0",
+          "name": "peperooni",
+          "price": "100",
+          "priceWithDiscount": 55,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 45,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "COLA",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 46,
+          "quantity": 2
+        }
+      ],
+      "price": "325.00",
+      "createdAt": "2025-11-24T14:55:04.140Z"
+    },
+    {
+      "id": "f0af",
+      "phone": "222222223333",
+      "address": "выфвыфdsadas",
+      "notes": "dasdasdsa",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "0",
+          "name": "peperooni",
+          "price": "100",
+          "priceWithDiscount": 55,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 45,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "COLA",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 46,
+          "quantity": 2
+        }
+      ],
+      "price": "325.00",
+      "createdAt": "2025-11-24T14:59:01.906Z"
+    },
+    {
+      "id": "9407",
+      "phone": "23333333333333",
+      "address": "dsadasdasdasdasd",
+      "notes": "adsdasdasdasd",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "0",
+          "name": "peperooni",
+          "price": "100",
+          "priceWithDiscount": 55,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 45,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "COLA",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 46,
+          "quantity": 2
+        }
+      ],
+      "price": "325.00",
+      "createdAt": "2025-11-24T15:02:10.926Z"
+    },
+    {
+      "id": "dcb9",
+      "phone": "333333333333333334",
+      "address": "dsadsadasdasd",
+      "notes": "dasdasdas",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "0",
+          "name": "peperooni",
+          "price": "100",
+          "priceWithDiscount": 55,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 45,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "COLA",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 46,
+          "quantity": 2
+        }
+      ],
+      "price": "325.00",
+      "createdAt": "2025-11-24T15:04:56.428Z"
+    },
+    {
+      "id": "9501",
+      "phone": "32333334444444444",
+      "address": "выфвфывфывфыв",
+      "notes": "вфывфывфывфывфы",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "3",
+          "name": "CHEBYREK",
+          "price": "150",
+          "priceWithDiscount": 78,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 48,
+          "quantity": 2
+        }
+      ],
+      "price": "156.00",
+      "createdAt": "2025-11-24T15:25:56.353Z"
+    },
+    {
+      "id": "6e87",
+      "phone": "34444444333",
+      "address": "dasdsadsadasd",
+      "notes": "dsadasdas",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "3",
+          "name": "CHEBYREK",
+          "price": "150",
+          "priceWithDiscount": 78,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 48,
+          "quantity": 2
+        }
+      ],
+      "price": "156.00",
+      "createdAt": "2025-11-24T15:27:10.724Z"
+    },
+    {
+      "id": "1064",
+      "phone": "3444444444444444444",
+      "address": "dsadsadasdas",
+      "notes": "dasdas",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "3",
+          "name": "CHEBYREK",
+          "price": "150",
+          "priceWithDiscount": 78,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 48,
+          "quantity": 2
+        }
+      ],
+      "price": "156.00",
+      "createdAt": "2025-11-24T15:35:23.563Z"
+    },
+    {
+      "id": "2e18",
+      "phone": "333333333333333333",
+      "address": "dsadasdsad",
+      "notes": "adsadasdas",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "1",
+          "name": "cheeeees",
+          "price": "150",
+          "priceWithDiscount": 78,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 48,
+          "quantity": 1
+        }
+      ],
+      "price": "78.00",
+      "createdAt": "2025-11-24T15:35:44.365Z"
+    },
+    {
+      "id": "45b4",
+      "phone": "35555555555555",
+      "address": "dsadsadsadas",
+      "notes": "dsadasdas",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "3",
+          "name": "CHEBYREK",
+          "price": "150",
+          "priceWithDiscount": 78,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 48,
+          "quantity": 1
+        }
+      ],
+      "price": "78.00",
+      "createdAt": "2025-11-24T15:38:05.358Z"
+    },
+    {
+      "id": "192b",
+      "phone": "5555555555",
+      "address": "dsadsaddsad",
+      "notes": "asdasdas",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "3",
+          "name": "CHEBYREK",
+          "price": "150",
+          "priceWithDiscount": 78,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 48,
+          "quantity": 1
+        }
+      ],
+      "price": "78.00",
+      "createdAt": "2025-11-24T15:40:21.968Z"
+    },
+    {
+      "id": "df26",
+      "phone": "66666666666",
+      "address": "dsadasdsadas",
+      "notes": "dsadsadasdas",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "3",
+          "name": "CHEBYREK",
+          "price": "150",
+          "priceWithDiscount": 78,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 48,
+          "quantity": 1
+        }
+      ],
+      "price": "78.00",
+      "createdAt": "2025-11-24T15:40:40.908Z"
+    },
+    {
+      "id": "fdaa",
+      "phone": "344444444444",
+      "address": "dasdsadasasdasd",
+      "notes": "dsadsadsad",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "3",
+          "name": "CHEBYREK",
+          "price": "150",
+          "priceWithDiscount": 76.5,
+          "url": "https://t4.ftcdn.net/jpg/07/81/91/75/360_F_781917553_VYFCGnlGJWYIy2KB0bHL7FPCwcibq1Ha.jpg",
+          "discount": 49,
+          "quantity": 5
+        }
+      ],
+      "price": "382.50",
+      "createdAt": "2025-11-24T15:50:58.163Z"
+    },
+    {
+      "id": "382b",
+      "phone": "+7 960 330-30-65",
+      "address": "выфвыфвфывфывфыв",
+      "notes": "ыфввфывыфвфывфывфы",
+      "name": "das",
+      "email": "2323@das",
+      "order": [
+        {
+          "id": "7",
+          "name": "Нулевой Контур",
+          "price": "550",
+          "priceWithDiscount": 297,
+          "url": "zero-contour.jpeg",
+          "discount": 46,
+          "quantity": 2
+        },
+        {
+          "id": "12",
+          "name": "COCA-COLA NEON SPARK",
+          "price": "250",
+          "priceWithDiscount": 135,
+          "url": "neon-spark.jpg",
+          "discount": 46,
+          "quantity": 1
+        }
+      ],
+      "price": "729.00",
+      "createdAt": "2025-12-08T13:30:15.767Z"
+    }
+  ]
+}

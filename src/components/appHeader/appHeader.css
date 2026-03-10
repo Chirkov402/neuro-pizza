@@ -1,0 +1,96 @@
+.app-header {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid #00ff41;
+    border-top: 1px solid #00ff41;
+    min-height: 120px;
+    align-items: center;
+    background: 
+    repeating-linear-gradient(
+        0deg,
+        rgba(0, 255, 65, 0.03) 0px,
+        rgba(0, 255, 65, 0.03) 1px,
+        transparent 1px,
+        transparent 2px
+    );
+}
+
+.header__logo {
+    display: flex;
+    gap: 5px;
+
+}
+
+.header__logo-h1 {
+    font-size: 36px;
+    color: #00ff9d;
+}
+
+
+.header__logo-pizza {
+    font-size: 36px;
+    color: #00ff41;
+    text-shadow: 0 0 10px #00ff41;
+    animation: horror-glitch 5s infinite;
+    transition: all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes horror-glitch {
+    0%, 7%, 10%, 17%, 20%, 27%, 30%, 37%, 40%, 47%, 50%, 57%, 60% {
+        text-shadow: 
+            0 0 15px #00ff41,
+            0 0 30px #00ff41,
+            0 0 45px #00ff41;
+        opacity: 1;
+        transform: translateX(0);
+    }
+    1%, 6%, 11%, 16%, 21%, 26%, 31%, 36%, 41%, 46%, 51%, 56%, 61% {
+        text-shadow: 
+            0 0 5px #00ff41;
+        opacity: 0.5;
+        transform: translateX(1px);
+    }
+    2%, 5%, 12%, 15%, 22%, 25%, 32%, 35%, 42%, 45%, 52%, 55%, 62% {
+        text-shadow: 
+            0 0 10px #00ff41,
+            0 0 20px #00ff41;
+        color: #00ff41;
+        opacity: 0.8;
+        transform: translateX(-1px);
+    }
+    3%, 8%, 13%, 18%, 23%, 28%, 33%, 38%, 43%, 48%, 53%, 58%, 63% {
+        text-shadow: none;
+        opacity: 0.2;
+        color: #00ff41;
+        transform: translateX(0);
+    }
+    65% {
+        text-shadow: 
+            0 0 40px #00ff41,
+            0 0 80px #00ff41;
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    70%, 100% {
+        text-shadow: 
+            0 0 2px #00ff41;
+        opacity: 0.1;
+        transform: scale(1);
+    }
+}
+
+.header__ul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    padding-left: 0px;
+}
+
+.header__ul-li {
+    font-size: 26px;
+    color: #00ff9d;   
+}
+
+.header__ul-a {
+    color: #00ff41;
+}
