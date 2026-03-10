@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/neuro-pizza/static/css/main.603a0188.css",
+    "main.js": "/neuro-pizza/static/js/main.584bfdaa.js",
+    "index.html": "/neuro-pizza/index.html",
+    "main.603a0188.css.map": "/neuro-pizza/static/css/main.603a0188.css.map",
+    "main.584bfdaa.js.map": "/neuro-pizza/static/js/main.584bfdaa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.603a0188.css",
+    "static/js/main.584bfdaa.js"
+  ]
+}
